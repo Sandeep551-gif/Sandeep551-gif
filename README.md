@@ -32,7 +32,7 @@
 | **Frontend**   | HTML, CSS, JavaScript, React |
 | **Databases**  | MySQL, SQL |
 | **Programming**| Java, JavaScript, Python |
-| **Tools**      | Git, GitHub, VS Code, Postman, Docker |
+| **Tools**      | Git, GitHub, VS Code, Eclipse IDE, Postman, Docker |
 
 ---
 
